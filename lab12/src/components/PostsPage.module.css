@@ -1,0 +1,33 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.searchWrap {
+  margin-bottom: 1.15rem;
+}
+
+.empty {
+  margin: 0;
+  padding: 1.5rem;
+  text-align: center;
+  color: var(--text-muted);
+  background-color: var(--surface-muted);
+  border: 1px dashed var(--border-strong);
+  border-radius: 8px;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.pageInfo {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}

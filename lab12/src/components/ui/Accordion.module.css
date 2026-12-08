@@ -1,0 +1,85 @@
+.accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.item {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background-color: var(--surface);
+  overflow: hidden;
+}
+
+.headerRow {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background-color: var(--surface-muted);
+  padding-right: 0.75rem;
+}
+
+.trigger {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.9rem 1rem;
+  background: transparent;
+  border: none;
+  text-align: left;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.trigger:hover {
+  background-color: #f1f5f9;
+}
+
+.trigger:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: -2px;
+}
+
+.titleText {
+  flex: 1;
+  text-transform: capitalize;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  background-color: var(--success-soft);
+  color: var(--success);
+}
+
+.chevron {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  width: 1.25rem;
+  text-align: center;
+}
+
+.action {
+  flex-shrink: 0;
+}
+
+.itemError {
+  padding: 0.6rem 1rem;
+  border-top: 1px solid #fecaca;
+  background-color: var(--danger-soft);
+}
+
+.panel {
+  padding: 1rem 1.15rem;
+  border-top: 1px solid var(--border);
+  background-color: var(--surface);
+}
